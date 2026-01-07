@@ -10,3 +10,5 @@ Lecture 01
 Note taker: James Watt
 
 Your notes start here.
+
+- added a test 
